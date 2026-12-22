@@ -1,3 +1,31 @@
+## [2.0.5](https://github.com/DanySK/kotlin-symmetric-matrix/compare/2.0.4...2.0.5) (2026-12-22)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#453](https://github.com/DanySK/kotlin-symmetric-matrix/issues/453)) ([9d72554](https://github.com/DanySK/kotlin-symmetric-matrix/commit/9d72554ad0eb9a8dfe3ab743da1ef2cc449f0e53))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#456](https://github.com/DanySK/kotlin-symmetric-matrix/issues/456)) ([386408f](https://github.com/DanySK/kotlin-symmetric-matrix/commit/386408f74df7095c506805465c0b1630ea0d1a83))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#458](https://github.com/DanySK/kotlin-symmetric-matrix/issues/458)) ([201b973](https://github.com/DanySK/kotlin-symmetric-matrix/commit/201b973d9585386d4c07154a7904525c55399d36))
+* **deps:** update gradle to v9.9.0 ([#446](https://github.com/DanySK/kotlin-symmetric-matrix/issues/446)) ([8660215](https://github.com/DanySK/kotlin-symmetric-matrix/commit/86602152278b11e892e38f93a6accb6492e7b960))
+* **deps:** update gradle to v9.9.1 ([#449](https://github.com/DanySK/kotlin-symmetric-matrix/issues/449)) ([27f9709](https://github.com/DanySK/kotlin-symmetric-matrix/commit/27f9709219da321cfdd36e5766f71b9420e56d11))
+* **deps:** update gradle to v9.9.2 ([#454](https://github.com/DanySK/kotlin-symmetric-matrix/issues/454)) ([02db049](https://github.com/DanySK/kotlin-symmetric-matrix/commit/02db04909cbaf31567373751c023b1ca45274e99))
+* **deps:** update gradle to v9.9.3 ([#457](https://github.com/DanySK/kotlin-symmetric-matrix/issues/457)) ([379093f](https://github.com/DanySK/kotlin-symmetric-matrix/commit/379093f0128117d160710b6f2a970e52a50c2301))
+* **deps:** update gradle to v9.9.4 ([#459](https://github.com/DanySK/kotlin-symmetric-matrix/issues/459)) ([7a31db8](https://github.com/DanySK/kotlin-symmetric-matrix/commit/7a31db85871a3f402ba96763d36652d93693ad8e))
+* **deps:** update node.js to v26.13.1 ([#451](https://github.com/DanySK/kotlin-symmetric-matrix/issues/451)) ([f5a6ae8](https://github.com/DanySK/kotlin-symmetric-matrix/commit/f5a6ae85d8e6e441eed4e48908f9ef45c1b2b11e))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#460](https://github.com/DanySK/kotlin-symmetric-matrix/issues/460)) ([8e6caf2](https://github.com/DanySK/kotlin-symmetric-matrix/commit/8e6caf2dc6a4f64eea08c84ba353d1f09c85b69c))
+* **deps:** update plugin multijvmtesting to v4.5.16 ([#461](https://github.com/DanySK/kotlin-symmetric-matrix/issues/461)) ([0d84d04](https://github.com/DanySK/kotlin-symmetric-matrix/commit/0d84d04bf5918c934a2478fa25134b2aedcdc699))
+* **deps:** update plugin publishoncentral to v9.3.1 ([3c8811d](https://github.com/DanySK/kotlin-symmetric-matrix/commit/3c8811d256256b630441d81df6c9160b67246f54))
+* **deps:** update plugin publishoncentral to v9.3.2 ([#450](https://github.com/DanySK/kotlin-symmetric-matrix/issues/450)) ([e47b069](https://github.com/DanySK/kotlin-symmetric-matrix/commit/e47b0695c4e3098fda78c42cd92cec47008540bd))
+* **deps:** update plugin publishoncentral to v9.3.3 ([#455](https://github.com/DanySK/kotlin-symmetric-matrix/issues/455)) ([a235640](https://github.com/DanySK/kotlin-symmetric-matrix/commit/a235640609023cf3bb73e97186bf577ed8fd5ebe))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#462](https://github.com/DanySK/kotlin-symmetric-matrix/issues/462)) ([f74512e](https://github.com/DanySK/kotlin-symmetric-matrix/commit/f74512edd5c3a7aa9a9d42d8d924fbfc85411316))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#463](https://github.com/DanySK/kotlin-symmetric-matrix/issues/463)) ([c347f61](https://github.com/DanySK/kotlin-symmetric-matrix/commit/c347f6127b461bb7707fa9f8501571f5d18ffae4))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.52 ([#452](https://github.com/DanySK/kotlin-symmetric-matrix/issues/452)) ([0d91489](https://github.com/DanySK/kotlin-symmetric-matrix/commit/0d914893c549d3c79eb32a05a67a75f74db76c09))
+
 ## [2.0.4](https://github.com/DanySK/kotlin-symmetric-matrix/compare/2.0.3...2.0.4) (2026-11-08)
 
 ### Dependency updates
